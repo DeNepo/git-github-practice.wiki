@@ -1,1 +1,1 @@
-Welcome to the git-github-lesson-plans wiki!
+Welcome to the git-github-practice wiki!
