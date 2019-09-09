@@ -55,7 +55,7 @@ Repeat this mini project until it is easy:
       1. Click on "Network" in the panel on the left
       1. Voila!  The forks and merges will be drawn like a graph of bubbles and arrows
 
-![](https://github.com/HackYourFutureBelgium/git-github-lesson-plans/blob/master/gh-chat-board.png)
+![](https://github.com/HackYourFutureBelgium/git-github-practice/blob/master/gh-chat-board.png)
 
 
 
