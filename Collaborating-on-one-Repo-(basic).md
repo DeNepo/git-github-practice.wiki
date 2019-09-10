@@ -51,7 +51,7 @@ __Part 2: The Team Edits one File__
 > - Does each Team Member's fork have all the same files as the main repo?
 > - Does each Team Member's computer have all the same files as their fork?
     
-__Part 3: Fixing Conflicts on GitHub__
+__Part 3: Fixing Simple Conflicts on GitHub__
 1. The RO adds a new markdown file called ```conflicts.md```
     * Write one line: ```edit this line```
 1. Each member of The team does these things at the same time:
