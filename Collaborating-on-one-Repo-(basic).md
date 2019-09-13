@@ -31,10 +31,10 @@ __Part 1: Team Members Add a File__
 > - Does each Team Member's fork have all the same files as the main repo?
 > - Does each Team Member's computer have all the same files as their fork?
     
-__Part 2: The Team Edits one File__
+__Part 2: The Team Edits one File (conflict time!)__
+1. (you will most likely experience [merge conflicts](https://help.github.com/en/articles/about-merge-conflicts). this is ok! take the time to learn how this happens and what to do about it)
 1. The RO adds a new markdown file called ```favorite-colors.md```
 1. Each member of The team does these things at the same time:
-    1. (BEWARE - each Team Member _must_ pull __before__ the RO accepts any changes)
     1. Pulls changes from the main repository to their fork
     1. Pulls changes from their fork to their computers
     1. Adds a line with their name and favorite color
@@ -42,33 +42,13 @@ __Part 2: The Team Edits one File__
     1. Pushes their changes to their fork on GitHub
     1. Sends a Pull Request to the main repo with their changes
 1. The RO then reviews and merges each pull request
-1. Each member of the Team: 
-    1. Pulls changes from the main repository to their fork
-    1. Pulls changes from their fork to their computers
-
-> __Check It! (before moving on)__
-> - Does the RO's main repo contain a new file from each member of The Team?
-> - Does each Team Member's fork have all the same files as the main repo?
-> - Does each Team Member's computer have all the same files as their fork?
-    
-__Part 3: Fixing Simple Conflicts on GitHub__
-1. The RO adds a new markdown file called ```conflicts.md```
-    * Write one line: ```edit this line```
-1. Each member of The team does these things at the same time:
-    1. (BEWARE - each Team Member _must_ pull __before__ the RO accepts any changes) 
-    1. Pulls changes from the main repository to their fork
-    1. Pulls changes from their fork to their computers
-    1. Edits the 
-    1. Commits their new changes locally
-    1. Pushes their changes to their fork on GitHub
-    1. Sends a Pull Request to the main repo with their changes
-1. The RO then reviews and merges each pull request
     * The first PR should have no problems merging
-    * Every one after that will cause a conflcit
+    * After that you'll have lots of merge conflicts
     * Here's how to [solve simple conflicts from GitHub](https://help.github.com/en/articles/resolving-a-merge-conflict-on-github)
 1. Each member of the Team: 
     1. Pulls changes from the main repository to their fork
     1. Pulls changes from their fork to their computers
+
 
 > __Check It!__
 > - Does the RO's main repo contain a new file from each member of The Team?
