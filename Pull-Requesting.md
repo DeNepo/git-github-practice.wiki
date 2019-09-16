@@ -65,29 +65,6 @@ Repeat this mini project until it is easy:
 
 ---
 
-## Resources
-
-GitHub Project Management Features:
-* [Project Board Walk Through](https://medium.com/@dawsonbotsford/how-to-use-github-projects-aa15a8411b72)
-* [Overview Article](https://www.lullabot.com/articles/managing-projects-with-github)
-* [GitHub's PM Webinar](https://www.youtube.com/watch?v=6fByt0o4UYs)
-* Guides:
-  * [Managing your Work withIssues](https://help.github.com/articles/managing-your-work-with-issues/)
-  * [Labeling Issues & PR's](https://help.github.com/articles/labeling-issues-and-pull-requests/)
-  * [Tracking Progress with Projects](https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
-  * [Tracking Progress with Milestones](https://help.github.com/articles/tracking-the-progress-of-your-work-with-milestones/)
-  * [Finding Info in a Repo](https://help.github.com/articles/finding-information-in-a-repository/)
-
-
-Workflow Methodologies:
-* [Agile](https://www.visualstudio.com/learn/what-is-agile/)
-* [Scrum](https://www.scrum.org/resources/what-is-scrum)
-* [Lean](http://www.disciplinedagiledelivery.com/lean-principles/)
-* [Kanban](https://www.sitepoint.com/how-why-to-use-the-kanban-methodology-for-software-development/)
-* [Waterfall](https://airbrake.io/blog/sdlc/waterfall-model)
-* [(VERY) Thorough Comparison](https://www.smartsheet.com/agile-vs-scrum-vs-waterfall-vs-kanban)
-
-
-[TOP](#index)
-
-
+## Some More Links
+* [Managing your Work withIssues](https://help.github.com/articles/managing-your-work-with-issues/)
+* [Labeling Issues & PR's](https://help.github.com/articles/labeling-issues-and-pull-requests/)
