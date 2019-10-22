@@ -20,4 +20,5 @@ __Using Git & GitHub__
 * The best resources for transitioning from GitKraken to the terminal
     1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
     1. [ungit](https://github.com/FredrikNoren/ungit) (a clear user interface for using git from the terminal)
+    1. [ohmyz.sh](https://ohmyz.sh/)
 
