@@ -12,6 +12,9 @@ __Using Git & GitHub__
     * [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4)
     * [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
     * [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (what really happens inside git?)
+* quick references:
+    * [rogerdudler](http://rogerdudler.github.com/git-guide)
+    * [firstaidgit](http://firstaidgit.io/#/)
 * articles
     * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
     * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
