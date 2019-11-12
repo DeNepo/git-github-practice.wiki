@@ -16,6 +16,7 @@ __Using Git & GitHub__
     * [rogerdudler](http://rogerdudler.github.com/git-guide)
     * [firstaidgit](http://firstaidgit.io/#/)
 * articles
+    * [bootcamp git](https://github.com/hcs/bootcamp-git/wiki)
     * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
     * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
     * [resolving conflicts with GitKraken](https://blog.axosoft.com/learn-git-merge-conflict/)
